@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>یاری زارە مار</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>یاری زارە مار</h1>
+
+    <div class="scores">
+      <div>سکۆر: <span id="score">0</span></div>
+      <div>باشترین: <span id="best">0</span></div>
+    </div>
+
+    <canvas id="game" width="400" height="400" aria-label="تەختەی یاری"></canvas>
+
+    <div class="controls">
+      <button id="startBtn">دەست پێبکە</button>
+      <button id="pauseBtn" disabled>وەستاندن</button>
+    </div>
+
+    <div class="pad" dir="ltr">
+      <button data-dir="up" aria-label="سەرەوە">▲</button>
+      <div class="row">
+        <button data-dir="left" aria-label="چەپ">◀</button>
+        <button data-dir="down" aria-label="خوارەوە">▼</button>
+        <button data-dir="right" aria-label="ڕاست">▶</button>
+      </div>
+    </div>
+
+    <p class="hint">کلیلەکانی ئاراستە یان W A S D بەکاربهێنە. Space بۆ وەستاندن. لەسەر مۆبایل بە ئاڕاستەی ڕاکێشان یان دوگمەکان کۆنترۆڵ بکە.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
